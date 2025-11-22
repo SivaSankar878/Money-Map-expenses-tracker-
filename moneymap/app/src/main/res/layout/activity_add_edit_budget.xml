@@ -1,0 +1,38 @@
+<!-- res/layout/activity_add_edit_budget.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etBudgetAmount"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Budget Amount"
+        android:inputType="numberDecimal"
+        tools:ignore="HardcodedText" />
+
+    <EditText
+        android:id="@+id/etBudgetDescription"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Budget Description"
+        tools:ignore="HardcodedText" />
+
+    <Button
+        android:id="@+id/btnSaveBudget"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Save Budget"
+        tools:ignore="HardcodedText" />
+
+    <Button
+        android:id="@+id/btnDeleteBudget"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Delete Budget"
+        android:visibility="gone"
+        tools:ignore="HardcodedText" /> <!-- Initially hidden -->
+</LinearLayout>

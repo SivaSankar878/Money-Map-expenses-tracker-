@@ -1,0 +1,38 @@
+<!-- res/layout/activity_add_edit_income.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etIncomeAmount"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Income Amount"
+        android:inputType="numberDecimal"
+        tools:ignore="HardcodedText" />
+
+    <EditText
+        android:id="@+id/etIncomeSource"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Income Source"
+        tools:ignore="HardcodedText" />
+
+    <Button
+        android:id="@+id/btnSaveIncome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Save Income"
+        tools:ignore="HardcodedText" />
+
+    <Button
+        android:id="@+id/btnDeleteIncome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Delete Income"
+        android:visibility="gone"
+        tools:ignore="HardcodedText" /> <!-- Initially hidden -->
+</LinearLayout>
